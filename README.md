@@ -4,6 +4,12 @@ An AI chat on my portfolio website that answers questions about my experience fr
 
 Try it live in the "Ask questions about my experience" section of the portfolio website.
 
+## Demo
+
+[Watch the 37-second demo on Loom](https://www.loom.com/share/45da1d04785e4486b7f741e2fd6a417a)
+
+The demo shows grounded answers about projects and tools, an answer in German for a question asked in German, and the fallback to the contact form for a question the documents don't cover.
+
 ## How it works
 
 ```mermaid
